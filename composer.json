@@ -28,10 +28,16 @@
             "php-http/discovery": true
         }
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/lambdaloopers/featurit-sdk-php.git"
+        }
+    ],
     "require": {
         "php": "^8.0.2",
         "ext-json": "*",
-        "featurit/featurit-sdk-php": "^1.0",
+        "featurit/featurit-sdk-php": "dev-chore/remove-unused-laminas-serializer",
         "illuminate/support": "^5.1 || ^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0 || ^11.0 || ^12.0"
     },
     "require-dev": {
